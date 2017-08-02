@@ -9,3 +9,5 @@ Create a guestlist which can be accessed cross-devices, refreshes without delay,
 * Auto-refresh to keep all devices in sync
 * Independent of device being used.
 
+### Resources
+[Skype Chat Link](https://join.skype.com/KjepZr3yCiZg)
